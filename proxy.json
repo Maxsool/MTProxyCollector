@@ -12,6 +12,18 @@
     "url": "https://t.me/proxy?server=178.105.249.190&port=8443&secret=dd104462821249bd7ac519130220c25d09"
   },
   {
+    "server": "3etare.co.uk.",
+    "port": "8443",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "5.161.144.158",
+    "port": "44381",
+    "secret": "3ePvwCDma6FCTvSlqwfxXgTj78Ag5muhQk70pasH8V4E4-_AIOZroUJO9KWrB_FeBOPvwCDma6FC",
+    "url": "https://t.me/proxy?server=5.161.144.158&port=44381&secret=3ePvwCDma6FCTvSlqwfxXgTj78Ag5muhQk70pasH8V4E4-_AIOZroUJO9KWrB_FeBOPvwCDma6FC"
+  },
+  {
     "server": "5.222.1.17",
     "port": "8443",
     "secret": "dd104462821249bd7ac519130220c25d09",
@@ -252,6 +264,12 @@
     "url": "https://t.me/proxy?server=87.248.144.98&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
+    "server": "91.98.97.225",
+    "port": "8443",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=91.98.97.225&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
     "server": "A2.callofdutyc.com",
     "port": "2083",
     "secret": "df9cb1eb497ea0e49d3b1af2cb774e6d",
@@ -268,12 +286,6 @@
     "port": "443",
     "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
     "url": "https://t.me/proxy?server=Rudmoain.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
-  },
-  {
-    "server": "Suodbo.co.uk.",
-    "port": "443",
-    "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-    "url": "https://t.me/proxy?server=Suodbo.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d"
   },
   {
     "server": "afkar.lavazem1.co.uk",
@@ -364,6 +376,12 @@
     "port": "443",
     "secret": "ede6397df0e9f9e084513bc792cc4250",
     "url": "https://t.me/proxy?server=pr.sincevidaokthen.co.uk&port=443&secret=ede6397df0e9f9e084513bc792cc4250"
+  },
+  {
+    "server": "premium.speed-benz.co.uk",
+    "port": "8443",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
     "server": "pro.khoorshid.co.uk",
