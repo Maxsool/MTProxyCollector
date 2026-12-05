@@ -192,6 +192,12 @@
     "url": "https://t.me/proxy?server=87.248.149.203&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQeWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
   },
   {
+    "server": "91.107.151.60",
+    "port": "8443",
+    "secret": "dd79e344818749bd7ac519130220c25d09",
+    "url": "https://t.me/proxy?server=91.107.151.60&port=8443&secret=dd79e344818749bd7ac519130220c25d09"
+  },
+  {
     "server": "91.107.172.243",
     "port": "8443",
     "secret": "dd79e344818749bd7ac519130220c25d09",
@@ -328,12 +334,6 @@
     "port": "8443",
     "secret": "dd104462821249bd7ac519130220c25d09",
     "url": "https://t.me/proxy?server=s7n.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09"
-  },
-  {
-    "server": "siya.sabzeshop.ir",
-    "port": "2026",
-    "secret": "00000000000000000000000000000000",
-    "url": "https://t.me/proxy?server=siya.sabzeshop.ir&port=2026&secret=00000000000000000000000000000000"
   },
   {
     "server": "sn.ir.ir.ir.meli-n12.info",
