@@ -438,6 +438,12 @@
     "url": "https://t.me/proxy?server=hi.asabaniat.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
+    "server": "hide.novcae.co.uk",
+    "port": "8443",
+    "secret": "dd104462821249bd7ac519130220c25d09",
+    "url": "https://t.me/proxy?server=hide.novcae.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+  },
+  {
     "server": "host.bahraman.co.uk",
     "port": "443",
     "secret": "ee79e344818749bd7ac519130220c25d09686f73742e62616872616d616e2e636f2e756b",
