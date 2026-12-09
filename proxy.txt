@@ -7,7 +7,6 @@ https://t.me/proxy?server=3621.mmd1.meli-n12.info&port=8443&secret=dd10446282124
 https://t.me/proxy?server=61.new1.ramkal12.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=731.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=85.133.196.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.25&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.196.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
@@ -15,6 +14,7 @@ https://t.me/proxy?server=85.133.200.149&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.200.154&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.200.155&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.200.210&port=8443&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=85.133.200.211&port=9443&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=85.133.200.231&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk
 https://t.me/proxy?server=85.133.200.232&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk
 https://t.me/proxy?server=85.133.200.234&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk

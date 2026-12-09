@@ -54,12 +54,6 @@
     "url": "https://t.me/proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "85.133.196.12",
-    "port": "8443",
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "https://t.me/proxy?server=85.133.196.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
     "server": "85.133.196.25",
     "port": "8443",
     "secret": "EERighJJvXrFGRMCIMJdCQ",
@@ -100,6 +94,12 @@
     "port": "8443",
     "secret": "EERighJJvXrFGRMCIMJdCQ",
     "url": "https://t.me/proxy?server=85.133.200.210&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "85.133.200.211",
+    "port": "9443",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=85.133.200.211&port=9443&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
     "server": "85.133.200.231",
