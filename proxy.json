@@ -6,6 +6,30 @@
     "url": "https://t.me/proxy?server=113h1.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09"
   },
   {
+    "server": "172.233.206.160",
+    "port": "8443",
+    "secret": "dd104462821249bd7ac519130220c25d09",
+    "url": "https://t.me/proxy?server=172.233.206.160&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+  },
+  {
+    "server": "172.233.35.41",
+    "port": "8443",
+    "secret": "dd104462821249bd7ac519130220c25d09",
+    "url": "https://t.me/proxy?server=172.233.35.41&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+  },
+  {
+    "server": "172.239.117.48",
+    "port": "8443",
+    "secret": "dd104462821249bd7ac519130220c25d09",
+    "url": "https://t.me/proxy?server=172.239.117.48&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+  },
+  {
+    "server": "172.239.233.230",
+    "port": "8443",
+    "secret": "dd104462821249bd7ac519130220c25d09",
+    "url": "https://t.me/proxy?server=172.239.233.230&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+  },
+  {
     "server": "62.60.184.100",
     "port": "2053",
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
@@ -54,12 +78,6 @@
     "url": "https://t.me/proxy?server=85.133.196.25&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "85.133.196.35",
-    "port": "8443",
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "https://t.me/proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
     "server": "85.133.196.40",
     "port": "8443",
     "secret": "EERighJJvXrFGRMCIMJdCQ",
@@ -82,12 +100,6 @@
     "port": "2053",
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "url": "https://t.me/proxy?server=85.133.200.155&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-    "server": "85.133.200.210",
-    "port": "8443",
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "https://t.me/proxy?server=85.133.200.210&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
     "server": "85.133.200.231",
@@ -322,6 +334,12 @@
     "port": "8443",
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "url": "https://t.me/proxy?server=mio.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "one.horizon555.co.uk",
+    "port": "8443",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=one.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
     "server": "pr.sincevidaokthen.co.uk",
