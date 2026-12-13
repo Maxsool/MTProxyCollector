@@ -6,10 +6,10 @@
     "url": "https://t.me/proxy?server=1.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09"
   },
   {
-    "server": "113h1.ir.ir.ir.meli-n12.info",
+    "server": "115.masi.ir.he6fhd.ru",
     "port": "8443",
     "secret": "dd104462821249bd7ac519130220c25d09",
-    "url": "https://t.me/proxy?server=113h1.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+    "url": "https://t.me/proxy?server=115.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09"
   },
   {
     "server": "172.233.206.160",
@@ -34,6 +34,18 @@
     "port": "8443",
     "secret": "dd104462821249bd7ac519130220c25d09",
     "url": "https://t.me/proxy?server=172.239.233.230&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+  },
+  {
+    "server": "3.mci.abrdns.com",
+    "port": "8443",
+    "secret": "dd104462821249bd7ac519130220c25d09",
+    "url": "https://t.me/proxy?server=3.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09"
+  },
+  {
+    "server": "571.ir.ir.ir.meli-n12.info",
+    "port": "8443",
+    "secret": "dd104462821249bd7ac519130220c25d09",
+    "url": "https://t.me/proxy?server=571.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09"
   },
   {
     "server": "62.60.184.100",
@@ -282,10 +294,10 @@
     "url": "https://t.me/proxy?server=Samecore.sincevidaokthen.co.uk&port=443&secret=ca2a359591ad2004613c455c1f4d8d90"
   },
   {
-    "server": "exiscos.co.uk.",
+    "server": "ccc.horizon555.co.uk",
     "port": "8443",
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-    "url": "https://t.me/proxy?server=exiscos.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+    "url": "https://t.me/proxy?server=ccc.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
     "server": "faq.slamawna.info",
@@ -306,12 +318,6 @@
     "url": "https://t.me/proxy?server=hey.mamadkhatar.com&port=2058&secret=eefc799aa05d09d0fc7162bf0ddd880d5c6865792e6d616d61646b68617461722e636f6d"
   },
   {
-    "server": "hide.novcae.co.uk",
-    "port": "8443",
-    "secret": "dd104462821249bd7ac519130220c25d09",
-    "url": "https://t.me/proxy?server=hide.novcae.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09"
-  },
-  {
     "server": "hide.sincevidaokthen.co.uk",
     "port": "443",
     "secret": "15b83ef5e77d275f178d060abf6abeca",
@@ -328,6 +334,12 @@
     "port": "8443",
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "url": "https://t.me/proxy?server=mio.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "mmd.mci.abrdns.com",
+    "port": "8443",
+    "secret": "dd104462821249bd7ac519130220c25d09",
+    "url": "https://t.me/proxy?server=mmd.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09"
   },
   {
     "server": "one.horizon555.co.uk",
@@ -358,5 +370,11 @@
     "port": "23",
     "secret": "eed0d6e111bada5511fcce9584deadbeef61636d2e6f7267",
     "url": "https://t.me/proxy?server=roy.gamerha.co.uk&port=23&secret=eed0d6e111bada5511fcce9584deadbeef61636d2e6f7267"
+  },
+  {
+    "server": "0867.ir.meli-n13.info",
+    "port": "8443",
+    "secret": "104462821249bd7ac519130220c25d09",
+    "url": "tg://proxy?server=0867.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09"
   }
 ]
