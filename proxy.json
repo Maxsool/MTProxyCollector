@@ -330,12 +330,6 @@
     "url": "https://t.me/proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca"
   },
   {
-    "server": "hide.true.caddyhub.net",
-    "port": "443",
-    "secret": "00000000000000000000000000000000",
-    "url": "https://t.me/proxy?server=hide.true.caddyhub.net&port=443&secret=00000000000000000000000000000000"
-  },
-  {
     "server": "hope.fastprx.co.uk",
     "port": "2082",
     "secret": "76a2652b198f51c549fc328176180bb6",
@@ -352,12 +346,6 @@
     "port": "8443",
     "secret": "dd104462821249bd7ac519130220c25d09",
     "url": "https://t.me/proxy?server=mmd.mci.abrdns.com&port=8443&secret=dd104462821249bd7ac519130220c25d09"
-  },
-  {
-    "server": "najva.caddyhub.net",
-    "port": "443",
-    "secret": "00000000000000000000000000000000",
-    "url": "https://t.me/proxy?server=najva.caddyhub.net&port=443&secret=00000000000000000000000000000000"
   },
   {
     "server": "new.fastprx.co.uk",
