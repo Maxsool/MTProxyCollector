@@ -210,6 +210,12 @@
     "url": "https://t.me/proxy?server=85.133.196.50&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
+    "server": "85.133.196.55",
+    "port": "8443",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=85.133.196.55&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
     "server": "85.133.200.154",
     "port": "2053",
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
