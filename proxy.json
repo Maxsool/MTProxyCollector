@@ -246,12 +246,6 @@
     "url": "https://t.me/proxy?server=85.133.196.25&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "85.133.196.55",
-    "port": "8443",
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "https://t.me/proxy?server=85.133.196.55&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
     "server": "85.133.200.154",
     "port": "2053",
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
@@ -306,6 +300,12 @@
     "url": "https://t.me/proxy?server=Samecore.sincevidaokthen.co.uk&port=443&secret=ca2a359591ad2004613c455c1f4d8d90"
   },
   {
+    "server": "blu.torshibandari.ir",
+    "port": "2026",
+    "secret": "00000000000000000000000000000000",
+    "url": "https://t.me/proxy?server=blu.torshibandari.ir&port=2026&secret=00000000000000000000000000000000"
+  },
+  {
     "server": "dh1.masi.ir.he6fhd.ru",
     "port": "8443",
     "secret": "dd104462821249bd7ac519130220c25d09",
@@ -358,12 +358,6 @@
     "port": "8443",
     "secret": "dd104462821249bd7ac519130220c25d09",
     "url": "https://t.me/proxy?server=s7n.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09"
-  },
-  {
-    "server": "sitebit.sibtorshi.ir",
-    "port": "2026",
-    "secret": "00000000000000000000000000000000",
-    "url": "https://t.me/proxy?server=sitebit.sibtorshi.ir&port=2026&secret=00000000000000000000000000000000"
   },
   {
     "server": "sn.ir.ir.ir.meli-n12.info",
