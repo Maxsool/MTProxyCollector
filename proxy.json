@@ -198,6 +198,12 @@
     "url": "https://t.me/proxy?server=62.60.184.70&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
+    "server": "62.60.184.76",
+    "port": "8880",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.76&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
     "server": "62.60.184.90",
     "port": "2096",
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
@@ -222,10 +228,22 @@
     "url": "https://t.me/proxy?server=62.60.223.35&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "62.60.223.40",
+    "server": "62.60.223.55",
     "port": "8080",
     "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+    "url": "https://t.me/proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.223.60",
+    "port": "8080",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.223.65",
+    "port": "8080",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.223.65&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
     "server": "731.masi.ir.he6fhd.ru",
@@ -238,12 +256,6 @@
     "port": "8443",
     "secret": "104462821249bd7ac519130220c25d09",
     "url": "https://t.me/proxy?server=85.133.196.65&port=8443&secret=104462821249bd7ac519130220c25d09"
-  },
-  {
-    "server": "85.133.196.65",
-    "port": "8443",
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "https://t.me/proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
     "server": "85.133.196.75",
@@ -316,12 +328,6 @@
     "port": "443",
     "secret": "ca2a359591ad2004613c455c1f4d8d90",
     "url": "https://t.me/proxy?server=Samecore.sincevidaokthen.co.uk&port=443&secret=ca2a359591ad2004613c455c1f4d8d90"
-  },
-  {
-    "server": "blu.zibayibaten.ir",
-    "port": "2026",
-    "secret": "00000000000000000000000000000000",
-    "url": "https://t.me/proxy?server=blu.zibayibaten.ir&port=2026&secret=00000000000000000000000000000000"
   },
   {
     "server": "dh1.masi.ir.he6fhd.ru",
