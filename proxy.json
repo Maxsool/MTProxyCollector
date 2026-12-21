@@ -228,6 +228,12 @@
     "url": "https://t.me/proxy?server=62.60.223.35&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
+    "server": "62.60.223.45",
+    "port": "8080",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.223.45&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
     "server": "62.60.223.55",
     "port": "8080",
     "secret": "EERighJJvXrFGRMCIMJdCQ",
@@ -246,6 +252,12 @@
     "url": "https://t.me/proxy?server=62.60.223.65&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
+    "server": "62.60.223.70",
+    "port": "8080",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.223.70&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
     "server": "731.masi.ir.he6fhd.ru",
     "port": "8443",
     "secret": "dd104462821249bd7ac519130220c25d09",
@@ -256,6 +268,12 @@
     "port": "8443",
     "secret": "104462821249bd7ac519130220c25d09",
     "url": "https://t.me/proxy?server=85.133.196.65&port=8443&secret=104462821249bd7ac519130220c25d09"
+  },
+  {
+    "server": "85.133.196.65",
+    "port": "8443",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
     "server": "85.133.196.75",
