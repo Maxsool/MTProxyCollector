@@ -192,12 +192,6 @@
     "url": "https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "62.60.223.45",
-    "port": "8080",
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "https://t.me/proxy?server=62.60.223.45&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
     "server": "62.60.223.65",
     "port": "8080",
     "secret": "EERighJJvXrFGRMCIMJdCQ",
@@ -292,6 +286,12 @@
     "port": "443",
     "secret": "15b83ef5e77d275f178d060abf6abeca",
     "url": "https://t.me/proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca"
+  },
+  {
+    "server": "im.dumaniltd.co.uk",
+    "port": "8443",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
     "server": "iphone.sincevidaokthen.co.uk",
