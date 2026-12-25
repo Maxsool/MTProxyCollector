@@ -240,12 +240,6 @@
     "url": "https://t.me/proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "62.60.223.40",
-    "port": "8080",
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
     "server": "62.60.223.70",
     "port": "8080",
     "secret": "EERighJJvXrFGRMCIMJdCQ",
@@ -304,12 +298,6 @@
     "port": "2053",
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "url": "https://t.me/proxy?server=87.248.144.92&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-    "server": "abiasemani.aliyarfine.info",
-    "port": "88",
-    "secret": "1603010200010001fc030386e24c3add",
-    "url": "https://t.me/proxy?server=abiasemani.aliyarfine.info&port=88&secret=1603010200010001fc030386e24c3add"
   },
   {
     "server": "dh1.masi.ir.he6fhd.ru",
