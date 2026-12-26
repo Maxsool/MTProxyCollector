@@ -48,6 +48,12 @@
     "url": "https://t.me/proxy?server=62.60.184.100&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
+    "server": "62.60.184.101",
+    "port": "8880",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.101&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
     "server": "62.60.184.104",
     "port": "8880",
     "secret": "EERighJJvXrFGRMCIMJdCQ",
@@ -112,6 +118,24 @@
     "port": "2053",
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "url": "https://t.me/proxy?server=62.60.184.191&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.184.192",
+    "port": "2053",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.192&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.184.194",
+    "port": "2053",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.194&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.184.195",
+    "port": "2053",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.195&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
     "server": "62.60.184.200",
@@ -258,6 +282,24 @@
     "url": "https://t.me/proxy?server=62.60.184.90&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
+    "server": "62.60.184.97",
+    "port": "8880",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.97&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.184.98",
+    "port": "8880",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.98&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.184.99",
+    "port": "8880",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.99&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
     "server": "62.60.223.105",
     "port": "8443",
     "secret": "EERighJJvXrFGRMCIMJdCQ",
@@ -292,6 +334,12 @@
     "port": "8443",
     "secret": "EERighJJvXrFGRMCIMJdCQ",
     "url": "https://t.me/proxy?server=85.133.196.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "85.133.196.150",
+    "port": "8443",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=85.133.196.150&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
     "server": "85.133.196.85",
@@ -330,18 +378,6 @@
     "url": "https://t.me/proxy?server=87.248.144.92&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "basket.30roz.ir",
-    "port": "2026",
-    "secret": "00000000000000000000000000000000",
-    "url": "https://t.me/proxy?server=basket.30roz.ir&port=2026&secret=00000000000000000000000000000000"
-  },
-  {
-    "server": "basket.kheyabadi.ir",
-    "port": "2026",
-    "secret": "00000000000000000000000000000000",
-    "url": "https://t.me/proxy?server=basket.kheyabadi.ir&port=2026&secret=00000000000000000000000000000000"
-  },
-  {
     "server": "dh1.masi.ir.he6fhd.ru",
     "port": "8443",
     "secret": "dd104462821249bd7ac519130220c25d09",
@@ -352,12 +388,6 @@
     "port": "444",
     "secret": "dd41b712fe12019c64e281bcb6aeccded7",
     "url": "https://t.me/proxy?server=faq.slamawna.info&port=444&secret=dd41b712fe12019c64e281bcb6aeccded7"
-  },
-  {
-    "server": "one.horizon555.co.uk",
-    "port": "8443",
-    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
-    "url": "https://t.me/proxy?server=one.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   },
   {
     "server": "premium.speed-benz.co.uk",
