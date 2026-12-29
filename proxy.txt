@@ -44,7 +44,6 @@ https://t.me/proxy?server=62.60.184.63&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.65&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.70&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.90&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ
-https://t.me/proxy?server=62.60.184.91&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.184.95&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=731.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09
@@ -62,6 +61,7 @@ https://t.me/proxy?server=87.248.144.91&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=87.248.144.92&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=87.248.144.93&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
 https://t.me/proxy?server=87.248.144.94&port=8880&secret=EERighJJvXrFGRMCIMJdCQ
+https://t.me/proxy?server=95.182.81.142&port=443&secret=ee0188dd521a7f214c26dc0a4cac7a993b7777772e636c6f7564666c6172652e636f6d
 https://t.me/proxy?server=dh1.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09
 https://t.me/proxy?server=faq.slamawna.info&port=444&secret=dd41b712fe12019c64e281bcb6aeccded7
 https://t.me/proxy?server=host.banafsh.co.uk&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ
