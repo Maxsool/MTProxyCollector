@@ -60,12 +60,6 @@
     "url": "https://t.me/proxy?server=3621.mmd1.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09"
   },
   {
-    "server": "5.222.31.147",
-    "port": "8443",
-    "secret": "1603010200010001fc030386e24c3add",
-    "url": "https://t.me/proxy?server=5.222.31.147&port=8443&secret=1603010200010001fc030386e24c3add"
-  },
-  {
     "server": "62.60.184.100",
     "port": "2053",
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
@@ -138,10 +132,46 @@
     "url": "https://t.me/proxy?server=62.60.184.123&port=444333&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
+    "server": "62.60.184.133",
+    "port": "8880",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.133&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.184.134",
+    "port": "8880",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
     "server": "62.60.184.137",
     "port": "2096",
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "url": "https://t.me/proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.184.141",
+    "port": "8880",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.184.142",
+    "port": "8880",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.142&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.184.143",
+    "port": "8880",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.184.144",
+    "port": "8880",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.144&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
     "server": "62.60.184.145",
@@ -172,6 +202,18 @@
     "port": "8880",
     "secret": "EERighJJvXrFGRMCIMJdCQ",
     "url": "https://t.me/proxy?server=62.60.184.168&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.184.176",
+    "port": "8880",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.176&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.184.177",
+    "port": "8880",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.184.177&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
     "server": "62.60.184.19",
@@ -276,10 +318,22 @@
     "url": "https://t.me/proxy?server=62.60.184.95&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
+    "server": "62.60.223.180",
+    "port": "8443",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.223.180&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
     "server": "62.60.223.190",
     "port": "8443",
     "secret": "EERighJJvXrFGRMCIMJdCQ",
     "url": "https://t.me/proxy?server=62.60.223.190&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "62.60.223.95",
+    "port": "8443",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=62.60.223.95&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
     "server": "731.masi.ir.he6fhd.ru",
@@ -318,16 +372,64 @@
     "url": "https://t.me/proxy?server=85.133.196.190&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
-    "server": "85.133.196.65",
-    "port": "8443",
-    "secret": "EERighJJvXrFGRMCIMJdCQ",
-    "url": "https://t.me/proxy?server=85.133.196.65&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
-  },
-  {
     "server": "85.133.196.85",
     "port": "8443",
     "secret": "EERighJJvXrFGRMCIMJdCQ",
     "url": "https://t.me/proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "85.133.200.130",
+    "port": "2096",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=85.133.200.130&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "85.133.200.131",
+    "port": "2083",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=85.133.200.131&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "85.133.200.132",
+    "port": "2096",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=85.133.200.132&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "85.133.200.133",
+    "port": "2096",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=85.133.200.133&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "85.133.200.166",
+    "port": "2096",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=85.133.200.166&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "85.133.200.167",
+    "port": "2053",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=85.133.200.167&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "85.133.200.169",
+    "port": "2096",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=85.133.200.169&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "85.133.200.170",
+    "port": "2083",
+    "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=85.133.200.170&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+  },
+  {
+    "server": "85.133.200.201",
+    "port": "8880",
+    "secret": "EERighJJvXrFGRMCIMJdCQ",
+    "url": "https://t.me/proxy?server=85.133.200.201&port=8880&secret=EERighJJvXrFGRMCIMJdCQ"
   },
   {
     "server": "87.248.144.188",
@@ -406,12 +508,6 @@
     "port": "2053",
     "secret": "eeNEgYdJvXrFGRMCIMJdCQ",
     "url": "https://t.me/proxy?server=host.delestershop12.ir.&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ"
-  },
-  {
-    "server": "khaleghe-hasti.gahsbegs-ahkjahs-ir.info",
-    "port": "444",
-    "secret": "1603010200010001fc030386e24c3add",
-    "url": "https://t.me/proxy?server=khaleghe-hasti.gahsbegs-ahkjahs-ir.info&port=444&secret=1603010200010001fc030386e24c3add"
   },
   {
     "server": "s47n.ir.ir.ir.meli-n12.info",
